@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "xebeck.overship",
+  "name": "Overship",
+  "version": "0.6.0",
+  "author": "xebeck",
+  "description": "Fast LAN-only file sharing: drop files on the bar icon to send to a nearby device, accept or decline incoming files (overshipd daemon)",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Overship",
+    "description": "Drop files on the icon to send, accept/decline incoming requests, live transfer progress, nearby devices",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
